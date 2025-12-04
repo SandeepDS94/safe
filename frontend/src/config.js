@@ -1,0 +1,3 @@
+export const OPENROUTESERVICE_API_KEY = "5b3ce3597851110001cf624888e866c0517744e4852993f9774a46c8";
+export const SUPABASE_URL = "https://ekfkcifxpeezchvvsuxz.supabase.co";
+export const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVrZmtjaWZ4cGVlemNodnZzdXh6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjQ0MDM1MjUsImV4cCI6MjA3OTk3OTUyNX0.ACXw7vf7cT-aZxieocjacEkffOrNloznXyRfJINA7yk";
